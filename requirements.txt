@@ -1,0 +1,7 @@
+Core data analysis and machine-learning dependencies
+
+numpy pandas scikit-learn
+
+Exploratory data analysis and visualization
+
+matplotlib seaborn plotly
